@@ -1,0 +1,4 @@
+watched helm and argocd video of nov batch on youtube ~ 6 hours
+read the L2 notes ~ 4 hours
+understand the complete istio service mesh using chatgpt ~ 2 hours
+attended evening class and learn about gcp ~ 2 hours
