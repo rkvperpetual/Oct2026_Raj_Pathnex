@@ -1,0 +1,70 @@
+Ansible - Install Apache and Start Service
+- name: Install and Start Apache
+  hosts: all
+  become: yes
+  tasks: 
+   - name: Install Apache
+     yum: 
+      name: httpd
+      state: present
+   - name: Start Apache
+     service:
+      name: httpd
+      state: started
+      enabled: yes
+
+Terraform - EC2 Instance
+provider "aws" {
+ region = "ap-south-2"
+}
+
+resource "aws_instance" "RajEC2" {
+ ami = "ami-0abhv2345bndv2435"
+ instance_type = "c7i-flex.large"
+ tags = {
+  Name = "Raj-C7"
+ }
+}
+
+Kubernetes - Create a ReplicaSet with 3 replicas
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+ name: raj-replicaset
+sepc:
+ replicas: 3
+ selector: 
+  matchLabels:
+   app: raj-app
+ template:
+  metadata:
+   labels:
+    app: raj-app
+  spec:
+   containers:
+    - name: app
+      image: nginx
+      ports:
+       - containerPort: 80
+
+Shell Script - User Info
+#!/bin/bash
+
+echo "Current User: $(whoami)"
+echo "Current User Groups: $(groups)"
+
+Docker
+# Docker File for ngnix web server
+FROM nginx:latest
+COPY index.html /usr/share/nginx/html/index.html
+
+#HTML
+<h1> Hello Raj</h1>
+
+#Bash
+#Real Path
+/usr/share/nginx/html
+
+#Bash
+docker build -t raj-nginx .
+docker run -d -p 80:80 raj-nginx
