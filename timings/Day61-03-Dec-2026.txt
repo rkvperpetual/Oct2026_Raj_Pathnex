@@ -1,0 +1,3 @@
+revised terraform from L1 notes ~ 2 hours
+prepare L2 terraform, modules, and others ~ 3 hours
+attended evening class ~ 3 hours
