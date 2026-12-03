@@ -1,0 +1,4 @@
+watched elk video of nov batch ~ 3 hours
+learned terraform for L2 interview and practiced it ~ 2.5 hours
+learned kubernetes and linux scenerio based questions ~ 3 hours
+revised the l1 important topics ~ 2 hours
