@@ -1,0 +1,4 @@
+practiced ci/cd using jenkins, argocd and kubernetes cluster ~ 4 hours
+learned and understand the questions for L2 ~ 3 hours
+attended evening session with neeraj bhaiya ~ 3 hours
+practiced english using gemini ~ 30 mins
