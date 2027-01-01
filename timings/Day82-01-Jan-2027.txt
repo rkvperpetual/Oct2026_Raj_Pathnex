@@ -1,0 +1,3 @@
+revised the L2 question ~ 4 hours
+practiced eventbridge,lambda,sqs, sns and boto3 with python ~ 3 hours
+practiced english speaking with gemini ~ 30 mins
